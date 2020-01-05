@@ -52,7 +52,7 @@ var options ={
 
 ### Themes
 
-
+For now, there are no themes available but you can customise this chart with a darker or lighter settings from CSS file, App.css and from custom settings above.
 
 
 
