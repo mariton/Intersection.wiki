@@ -8,7 +8,7 @@
 ### Description
 
 Matrices intersection chart.
-
+![](https://github.com/mariton/Intersection/blob/master/intersection/public/intersection%20chart.png)
 
 ### Input data files and custom settings
 
