@@ -46,7 +46,7 @@ _product_id_ - id of the matrix
 
 _color_ - color to represent each matrix
 
-_data_ - stores data by rows and columns , _y_ is the row of data, _x_ is the column of data, _value_ of the intersection
+_data_ - stores data by rows and columns , _y_ is the row of data, _items_ all data from that row with an _x_ that represents the column and a _value_ of the intersection 
 
 ***
 
