@@ -7,7 +7,7 @@
 
 ### Description
 
-Matrices intersection chart can be used to visualise 
+Matrices intersection chart.
 
 ### Input data files and custom settings
 
@@ -36,6 +36,10 @@ Input data for the chart must be in the format below.
             },
 ]
 ```
+
+***
+
+_label_ - used for labelling each matrix type
 
 Custom settings for legend and chart title must be in the format below.
 
