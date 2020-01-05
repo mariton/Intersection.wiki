@@ -12,7 +12,7 @@ Matrices intersection chart can be used to visualise
 ### Input data files and custom settings
 
 Input data for the chart must be in the format below.
-<javascript>
+```javascript
   var data = [{
                 label:"TYPE 1",
                 product_id: 1,
@@ -35,11 +35,11 @@ Input data for the chart must be in the format below.
                     ]
             },
 ]
-</javascript>
+```
 
 Custom settings for legend and chart title must be in the format below.
 
-<javascript>
+```javascript
 var options ={
     titleSettings: {title:"CHART TITLE", fontColor:"#3a3a3a"},
     legendSettings: { position: 'right', align:'top', visible: true, height: '100', width: '400', category: "label", 
@@ -48,7 +48,8 @@ var options ={
     chartSettings: {fontColor:"#000", colorIntersection:"#fff459"},
     tooltipSettings:{title:"Total number for both types"}
   }
-</javascript>
+```
+
 ### Themes
 
 
