@@ -39,7 +39,16 @@ Input data for the chart must be in the format below.
 
 ***
 
+
 _label_ - used for labelling each matrix type
+
+_product_id_ - id of the matrix
+
+_color_ - color to represent each matrix
+
+_data_ - stores data by rows and columns , _y_ is the row of data, _x_ is the column of data, _value_ of the intersection
+
+***
 
 Custom settings for legend and chart title must be in the format below.
 
