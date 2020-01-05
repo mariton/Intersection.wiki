@@ -9,6 +9,7 @@
 
 Matrices intersection chart.
 
+
 ### Input data files and custom settings
 
 Input data for the chart must be in the format below.
