@@ -54,14 +54,18 @@ _data_ - stores data by rows and columns , _y_ is the row of data, _items_ all d
 Custom settings for legend and chart title must be in the format below.
 
 ```javascript
-var options ={
-    titleSettings: {title:"CHART TITLE", fontColor:"#3a3a3a"},
-    legendSettings: { position: 'right', align:'top', visible: true, height: '100', width: '400', category: "label", 
-                    title:"TYPE", fontColor:"#3a3a3a",
-                    showIntersection:true, labelIntersection:"INTERSECTION", colorIntersection:"#fff459"},
-    chartSettings: {fontColor:"#000", colorIntersection:"#fff459"},
-    tooltipSettings:{title:"Total number for both types"}
-  }
+var options = {
+    titleSettings: { title: "CHART TITLE", fontColor: "#3a3a3a" },
+    legendSettings: {
+        position: 'right',
+        align: 'top',
+        visible: true, height: '100', width: '400', category: "label",
+        title: "TYPE", fontColor: "#3a3a3a",
+        showIntersection: true, labelIntersection: "INTERSECTION", colorIntersection: "#fff459"
+    },
+    chartSettings: { fontColor: "#000", colorIntersection: "#fff459" },
+    tooltipSettings: { title: "Total number for both types" }
+}
 ```
 
 ### Themes
